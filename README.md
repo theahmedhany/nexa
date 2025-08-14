@@ -174,13 +174,13 @@ A modern Flutter application that enables users to create and manage their socia
 
 ### Demo Video
 
-🎥 **[App Demo Video]** - _Link to be provided_
+https://github.com/user-attachments/assets/79f78140-83d1-47ff-857f-ced919ca2523
 
 > A comprehensive walkthrough showcasing all app features including authentication, profile management, theme switching, and community browsing.
 
 ### APK Download
 
-📱 **[Download APK]** - https://drive.google.com/file/d/1ZhmsfdOY5BE-xvikJoseq55N6trOun4H/view?usp=drive_link
+**[⬇ Download APK](https://drive.google.com/file/d/1ZhmsfdOY5BE-xvikJoseq55N6trOun4H/view?usp=drive_link)**
 
 > Direct download link for Android APK file to test the application on Android devices.
 
